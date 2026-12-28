@@ -8,6 +8,4 @@ public class Course {
     String title;
     String trainer;
     double price;
-
-
 }
