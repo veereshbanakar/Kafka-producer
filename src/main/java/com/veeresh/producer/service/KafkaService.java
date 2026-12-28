@@ -13,7 +13,7 @@ public class KafkaService {
 
     public String sendMessage(Course course){
 
-        kafkaTemplate.send("veeresh","course",course);
+        kafkaTemplate.send("test","course",course);
          return "course msg send to kafka";
     }
 }
